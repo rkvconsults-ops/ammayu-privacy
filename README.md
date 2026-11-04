@@ -1,6 +1,6 @@
-# Preg Journey privacy policy
+# Ammayu privacy policy
 
-The public privacy policy for the Preg Journey Android app, required by Google Play.
+The public privacy policy for the Ammayu Android app (formerly Preg Journey), required by Google Play.
 
 Published at https://rkvconsults-ops.github.io/preg-journey-privacy/
 
